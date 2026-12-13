@@ -4,8 +4,10 @@ This device has limit of compressed ramdisk around 30 000 000 bytes
 
 Somewhere between 29 614 258 and 30 070 952
 
-Probably useful link - https://github.com/SHIFTPHONES/android_bootable_bootloader_edk2/blob/sos-3.x/QcomModulePkg/Library/BootLib/BootLinux.c#L2443-L2539
+UPD 12/13/26: I have found ways to reduce size of the compressed ramdisk so there would be working recovery with decrypt function! Possible to get up to -10mb!
 
+Probably useful link - https://github.com/SHIFTPHONES/android_bootable_bootloader_edk2/blob/sos-3.x/QcomModulePkg/Library/BootLib/BootLinux.c#L2443-L2539
+mb
 Device does not support gzip compression even if it compresses size better so thats not solution
 
 I have tried every possible way to perform diagnostics and  finding whats problem is even filling with zeroes and renaming files  but no way it could be soled I believe there is limit
