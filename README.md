@@ -4,7 +4,7 @@ This device has limit of compressed ramdisk around 30 000 000 bytes
 
 Somewhere between 29 614 258 and 30 070 952
 
-# UPD 12/13/26: I have found ways to reduce size of the compressed ramdisk so there would be working recovery with decrypt function! Possible to get up to -10mb!
+UPD 12/13/26: I have found ways to reduce size of the compressed ramdisk so there would be working recovery with decrypt function! Possible to get up to -10mb!
 
 Probably useful link - https://github.com/SHIFTPHONES/android_bootable_bootloader_edk2/blob/sos-3.x/QcomModulePkg/Library/BootLib/BootLinux.c#L2443-L2539
 mb
