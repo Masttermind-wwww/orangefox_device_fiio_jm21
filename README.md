@@ -34,8 +34,6 @@ Found repo https://github.com/ocnaibill/jm21-tree - author did TREMENDOUS work t
 
 What about recovery: funny thing is we both did the same work about recovery and our achievements are the same and we both stopped working on decryption cause it was too hard, we both figured out to mount /vendor for decrypt chain both found out mtp breaks usb and both reproduced the same decypt chain: qseecomd QSEE keymint-qti keystore2 worked but selinux and init brought errors
 
-Just funny how I published recovery with the same progress on October 23rd and author published his repo on October 24th again with the same recovery progress
-
 So
 
 I will upload old logs and files of my work and archive my repo
