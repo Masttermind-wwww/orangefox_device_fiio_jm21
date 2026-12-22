@@ -26,7 +26,7 @@ About https://github.com/Lannamokia/jm21-orangefox: there are so many unexpected
 
 I have compared orangefox repos of similar devices as our bengal but ofrp device tree there was TOO EASY and TOO ORDINARY
 
-JM21 realization is much harder definitely, just look device tree https://github.com/Lannamokia/jm21-orangefox
+JM21 realization is much harder definitely, just look device tree https://github.com/Lannamokia/jm21-orangefox CHANGES ARE NOT OBVIOUS 
 
 One more thing:
 
