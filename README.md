@@ -10,8 +10,6 @@ Device does not support gzip compression even if it compresses size better so th
 
 Btw,ramdisk itself can be more than 30 000 000 bytes but its compressed size is the limit
 
-If there is solution - I will continue to develop it but  if there is no solution - possibly I have finished my work on that  project
-
 Probably useful link:
 
 https://github.com/SHIFTPHONES/android_bootable_bootloader_edk2/blob/sos-3.x/QcomModulePkg/Library/BootLib/BootLinux.c#L2443-L2539
@@ -22,17 +20,15 @@ UPD 12/22/26: I have found https://github.com/Lannamokia/jm21-orangefox - recove
 
 Few more words
 
-About https://github.com/Lannamokia/jm21-orangefox: there are so many unexpected changes, author did TREMENDOUS work, just look what he did, thats too cool; 
+About https://github.com/Lannamokia/jm21-orangefox: there are so many unexpected changes, author did TREMENDOUS work
 
-I have compared orangefox repos of similar devices as our bengal but ofrp device tree there was TOO EASY and TOO ORDINARY
+I have compared orangefox device tree repos of similar devices as our bengal but ofrp device tree there was TOO ORDINARY while 
 
 JM21 realization is much harder definitely, just look device tree https://github.com/Lannamokia/jm21-orangefox CHANGES ARE NOT OBVIOUS 
 
-One more thing:
+Found repo https://github.com/ocnaibill/jm21-tree - author did TREMENDOUS work too, REALLY useful for JM21
 
-Found repo https://github.com/ocnaibill/jm21-tree - author did TREMENDOUS work too REALLY useful for JM21
-
-What about recovery: funny thing is we both did the same work about recovery and our progress on recovery is the same
+What about recovery: funny thing is we both did the same work about recovery and our progress on recovery was the same
 
 So
 
