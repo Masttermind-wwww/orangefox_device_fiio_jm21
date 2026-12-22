@@ -22,7 +22,7 @@ Few more words
 
 About https://github.com/Lannamokia/jm21-orangefox: there are so many unexpected changes, author did TREMENDOUS work
 
-I have compared orangefox device tree repos of similar devices as our bengal but ofrp device tree there was TOO ORDINARY while 
+I have compared orangefox device tree repos of similar devices as our bengal but ofrp device trees there were TOO SIMPLE 
 
 JM21 realization is much harder definitely, just look device tree https://github.com/Lannamokia/jm21-orangefox CHANGES ARE NOT OBVIOUS 
 
