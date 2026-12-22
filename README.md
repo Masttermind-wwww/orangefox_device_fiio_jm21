@@ -30,9 +30,9 @@ JM21 realization is much harder definitely, just look device tree https://github
 
 One more thing:
 
-Found repo https://github.com/ocnaibill/jm21-tree - author did TREMENDOUS work too
+Found repo https://github.com/ocnaibill/jm21-tree - author did TREMENDOUS work too REALLY useful for JM21
 
-What about recovery: funny thing is we both did the same work about recovery and our achievements are the same and we both stopped working on decryption cause it was too hard, we both figured out to mount /vendor for decrypt chain both found out mtp breaks usb and both reproduced the same decypt chain: qseecomd QSEE keymint-qti keystore2 worked but selinux and init brought errors
+What about recovery: funny thing is we both did the same work about recovery and our progress on recovery is the same
 
 So
 
