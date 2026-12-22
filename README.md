@@ -17,3 +17,5 @@ Probably useful link:
 https://github.com/SHIFTPHONES/android_bootable_bootloader_edk2/blob/sos-3.x/QcomModulePkg/Library/BootLib/BootLinux.c#L2443-L2539
 
 UPD 12/13/26: I have found ways to reduce size of the compressed ramdisk so there would be working recovery with decrypt function! Possible to get up to -10mb!
+
+UPD 12/22/26: I have found https://github.com/Lannamokia/jm21-orangefox - recovery with working decryption, I have not tested it, only reviewed the code, it definitely took a lot of time and effort to bring recovery to life, so my repo is no more needed, Im archiving it, thanks for those who downloaded it, it was pretty interesting to work on this recovery
